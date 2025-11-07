@@ -1,0 +1,49 @@
+1. 
+program Nome;
+var n : string;
+begin
+  writeln ('Qual é o seu nome?');
+  read (n);
+  writeln ('Bem vindo ', n);
+end.
+
+2.
+program Soma;
+var a, b : integer;
+begin
+  read (a);
+  read (b);
+  write (a+b);
+end.
+
+3.
+program comparacao;
+var a : integer;
+begin
+  read (a);
+  if a > 0 then 
+    Write ('O número é positivo')
+  else if a < 0 then 
+        Write ('O número é negativo')
+  else Write ('O número é igual a zero');
+end.
+
+4.
+program Contagem;
+var a : integer;
+begin
+  for a := 1 to 30 do
+    Writeln (a)
+end.
+
+5.
+program somatotal;
+var a, n, soma: integer;
+begin
+  Writeln ('Digite um número positivo');
+  readln (n);
+  soma := 0;
+  for a := 1 to n do
+    soma := soma + a;
+    Writeln (soma);
+end.
